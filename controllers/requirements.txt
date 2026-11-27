@@ -4,3 +4,4 @@ reportlab==4.0.4
 Werkzeug>=3.0.0
 gunicorn
 mysql-connector-python
+python-dotenv

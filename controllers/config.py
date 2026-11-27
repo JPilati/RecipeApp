@@ -1,9 +1,20 @@
-"""Configurações da aplicação"""
+"""Configurações da aplicação.
+
+As senhas e chaves NÃO ficam no código: são lidas do arquivo .env
+(que não vai para o GitHub). Veja o modelo em .env.example.
+"""
 import os
+import secrets
+
+from dotenv import load_dotenv
+
+# Lê o arquivo .env que fica na mesma pasta deste arquivo
+load_dotenv(os.path.join(os.path.dirname(os.path.abspath(__file__)), '.env'))
 
 class Config:
     """Configurações gerais da aplicação"""
-    SECRET_KEY = os.environ.get('SECRET_KEY') or 'sua_chave_secreta_aqui'
+    # Se não houver SECRET_KEY no .env, gera uma aleatória (os logins caem ao reiniciar)
+    SECRET_KEY = os.environ.get('SECRET_KEY') or secrets.token_hex(32)
     UPLOAD_FOLDER = 'static/uploads'
     ALLOWED_EXTENSIONS = {'png', 'jpg', 'jpeg', 'gif'}
     
@@ -23,5 +34,5 @@ class Config:
     # === Configurações do MySQL ===
     DB_HOST = os.environ.get('DB_HOST', 'localhost')
     DB_USER = os.environ.get('DB_USER', 'root')
-    DB_PASSWORD = os.environ.get('DB_PASSWORD', '20162540')
+    DB_PASSWORD = os.environ.get('DB_PASSWORD', '')
     DB_NAME = os.environ.get('DB_NAME', 'recipe_app')
