@@ -54,6 +54,6 @@ O envio de e-mail para recuperar a senha é opcional. Sem ele configurado, o lin
 - [Projeto Jornada](https://github.com/JPilati/Projeto-Jornada): app em Flutter para controle de documentos, colaboradores e frota · [Site](https://jpilati.github.io/Projeto-Jornada/)
 - [Arquitetura de Software](https://github.com/JPilati/Avaliacao-Arquitetura-de-Software): projeto em equipe com a arquitetura de uma editora digital
 - [Front-End](https://github.com/JPilati/Front-End): aulas e exercícios de HTML, CSS e JavaScript · [Site](https://jpilati.github.io/Front-End/)
-- [Calculadora](https://github.com/JPilati/Calculadora): calculadora simples em HTML, CSS e JavaScript
+- [Calculadora](https://github.com/JPilati/Calculadora): calculadora simples em HTML, CSS e JavaScript · [Site](https://jpilati.github.io/Calculadora/)
 
 [Ver todos os projetos no meu perfil](https://github.com/JPilati)
